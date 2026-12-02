@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:59:55+00:00",
+  "generated_at": "2026-12-02T13:12:21+00:00",
   "projects": [
     {
       "name": "JobAlerts",
@@ -11,7 +11,7 @@
           "title": "Weekday/date must be calendar-correct",
           "status": "FAIL",
           "failures": [
-            "Expected PT date `Monday, Nov 30 2026` was not found"
+            "Expected PT date `Wednesday, Dec 2 2026` was not found"
           ],
           "passes": [
             "Known bad date strings are absent",
@@ -25,7 +25,6 @@
           "status": "PASS",
           "failures": [],
           "passes": [
-            "Included job link validated: www.amazon.jobs",
             "Included job link validated: www.amazon.jobs",
             "Included job link validated: www.okta.com",
             "Included job link validated: www.okta.com"
@@ -85,7 +84,7 @@
           "title": "Live DATA freshness must match current PT date or acceptable sync lag",
           "status": "FAIL",
           "failures": [
-            "`DATA.meta.todayKey` is `2026-07-27`, expected `2026-11-30` or `2026-12-01`",
+            "`DATA.meta.todayKey` is `2026-07-27`, expected `2026-12-02` or `2026-12-02`",
             "All live vitals report `No data`"
           ],
           "passes": [
