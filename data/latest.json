@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:53:41+00:00",
+  "generated_at": "2026-12-11T07:45:02+00:00",
   "projects": [
     {
       "name": "JobAlerts",
@@ -11,7 +11,7 @@
           "title": "Weekday/date must be calendar-correct",
           "status": "FAIL",
           "failures": [
-            "Expected PT date `Wednesday, Dec 9 2026` was not found"
+            "Expected PT date `Thursday, Dec 10 2026` was not found"
           ],
           "passes": [
             "Known bad date strings are absent",
@@ -85,7 +85,7 @@
           "title": "Live DATA freshness must match current PT date or acceptable sync lag",
           "status": "FAIL",
           "failures": [
-            "`DATA.meta.todayKey` is `2026-07-27`, expected `2026-12-09` or `2026-12-10`",
+            "`DATA.meta.todayKey` is `2026-07-27`, expected `2026-12-10` or `2026-12-11`",
             "All live vitals report `No data`"
           ],
           "passes": [
